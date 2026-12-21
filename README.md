@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.25506873"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25506873.svg" alt="DOI"/></a>
+  <a href="https://doi.org/10.5281/zenodo.25506873"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25506873-1682D4?style=for-the-badge&logo=zenodo&logoColor=white" alt="DOI"/></a>
 </p>
 
 <p align="center">
@@ -26,8 +26,7 @@
   The model exports a <b>ParaView animation</b> with the tool visible.
 </p>
 
-<img width="3840" height="2160" alt="fsam calculix" src="https://github.com/user-attachments/assets/2c8c8fe8-d70f-4f44-b6c7-db0dee02820c" />
-
+<img width="1008" alt="model setup" src="images/fig_model_setup.png" />
 
 ---
 
@@ -290,7 +289,7 @@ levels: the heat input and tool step are the same on all four.
 
 Thermal results from mesh L4, stress results from mesh L3.
 
-
+<img width="900" alt="thermal cycles" src="images/fig_thermal_cycles_peak_section.png" />
 
 ### Thermal
 
@@ -308,7 +307,7 @@ The hottest point is the AA7075 layer under the AA6061 pass. On L4 it sits
 at about the AA7075 solidus, slightly above the 0.9 × solidus target used to
 calibrate `HEAT_SCALE` on an earlier mesh.
 
-
+<img width="900" alt="residual stress" src="images/fig_residual_stress.png" />
 
 ### Residual stress (after cooling and clamp release, section x = 100 mm)
 

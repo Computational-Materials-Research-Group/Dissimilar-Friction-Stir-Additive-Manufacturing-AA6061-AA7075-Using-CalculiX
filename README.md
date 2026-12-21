@@ -26,7 +26,8 @@
   The model exports a <b>ParaView animation</b> with the tool visible.
 </p>
 
-<img width="1008" alt="model setup" src="images/fig_model_setup.png" />
+<img width="3840" height="2160" alt="fsam calculix" src="https://github.com/user-attachments/assets/3f43517e-9c55-47b9-8f4d-220ed4e90525" />
+
 
 ---
 

@@ -251,7 +251,7 @@ The mesh is finest within 16 mm of the weld centreline and grows
 geometrically towards the clamped edge. Only the mesh changes between
 levels: the heat input and tool step are the same on all four.
 
-<img width="900" alt="mesh convergence" src="images/fig_mesh_convergence.png" />
+
 
 ### Thermal model, GCI from L2–L3–L4 (mean over x = 60–140 mm)
 
@@ -290,7 +290,7 @@ levels: the heat input and tool step are the same on all four.
 
 Thermal results from mesh L4, stress results from mesh L3.
 
-<img width="900" alt="thermal cycles" src="images/fig_thermal_cycles_peak_section.png" />
+
 
 ### Thermal
 
@@ -308,7 +308,7 @@ The hottest point is the AA7075 layer under the AA6061 pass. On L4 it sits
 at about the AA7075 solidus, slightly above the 0.9 × solidus target used to
 calibrate `HEAT_SCALE` on an earlier mesh.
 
-<img width="900" alt="residual stress" src="images/fig_residual_stress.png" />
+
 
 ### Residual stress (after cooling and clamp release, section x = 100 mm)
 
